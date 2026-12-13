@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mint Condition Coin & Currency Collecting Club</title>
+
+<style>
+:root{
+  --gold:#D4AF37;
+  --navy:#102A43;
+  --light:#F7F9FC;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Segoe UI, Arial, sans-serif;
+  background:var(--light);
+  color:#333;
+}
+
+nav{
+  background:var(--navy);
+  padding:15px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:var(--gold);
+}
+
+header{
+  background:
+  linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+  url("954504433_2279167462628649_4872874063412480482_n.jpg");
+  background-size:cover;
+  background-position:center;
+  height:55vh;
+  min-height:400px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  color:white;
+}
+
+header h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+h2{
+  color:var(--navy);
+  margin-bottom:20px;
+}
+
+.about,
+.coinmonth,
+.checker,
+.contact-card,
+.shop-card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+
+.stat{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.stat h3{
+  color:var(--gold);
+  font-size:2rem;
+}
+
+.coinmonth{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  align-items:center;
+}
+
+.coinmonth img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.card img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+}
+
+.card h3{
+  padding:15px;
+}
+
+.card p{
+  padding:0 15px 15px;
+}
+
+.checkers,
+.shop-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:20px;
+}
+
+input,
+textarea{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+button,
+.shop-btn{
+  background:var(--gold);
+  color:white;
+  border:none;
+  padding:12px 20px;
+  border-radius:5px;
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-block;
+}
+
+.result{
+  background:#f0f0f0;
+  padding:12px;
+  margin-top:10px;
+  border-radius:5px;
+}
+
+footer{
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:25px;
+  margin-top:40px;
+}
+
+@media(max-width:900px){
+
+.coinmonth{
+grid-template-columns:1fr;
+}
+
+header h1{
+font-size:2rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#coinmonth">Coin of the Month</a>
+<a href="#gallery">Gallery</a>
+<a href="#checker">Value Checker</a>
+<a href="#shop">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<div>
+<h1>🪙 Mint Condition Coin & Currency Collecting Club</h1>
+<p>Exploring History Through Coins and Paper Money</p>
+</div>
+</header>
+
+<section id="about">
+
+<div class="about">
+<h2>About Our Club</h2>
+
+<p>
+Our Coin & Currency Collecting Club brings together collectors who love coins,
+banknotes, tokens, and world currencies. Members share their collections,
+learn about history, and discover valuable items.
+</p>
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h3>10</h3>
+<p>Members</p>
+</div>
+
+<div class="stat">
+<h3>56</h3>
+<p>Coins Studied</p>
+</div>
+
+<div class="stat">
+<h3>24</h3>
+<p>Currency Notes</p>
+</div>
+
+<div class="stat">
+<h3>2</h3>
+<p>Meetings Held</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="coinmonth">
+
+<h2>🏆 Coin of the Month</h2>
+
+<div class="coinmonth">
+
+<img src="945778013_1184771680655883_630927223673038146_n.jpg" alt="Coin of the Month">
+
+<div>
+<h3>Featured Collection</h3>
+
+<p>
+This month's featured collection includes historical paper currency,
+world banknotes, and collectible coins displayed by a club member.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Club Gallery</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="948826093_4000949940055713_6358056644029236349_n.jpg">
+<h3>Currency Collection Showcase</h3>
+<p>Organized collection binders and banknotes.</p>
+</div>
+
+<div class="card">
+<img src="952283455_4692243707588283_2828280238590274870_n.jpg">
+<h3>Club Meeting</h3>
+<p>Members discussing coins and collecting.</p>
+</div>
+
+<div class="card">
+<img src="946718537_985532431304344_6118299324288335301_n.jpg">
+<h3>Presentation</h3>
+<p>Sharing unique collectible items.</p>
+</div>
+
+<div class="card">
+<img src="954504433_2279167462628649_4872874063412480482_n.jpg">
+<h3>Member Showcase</h3>
+<p>Collectors displaying their favorite pieces.</p>
+</div>
+
+<div class="card">
+<img src="945778013_1184771680655883_630927223673038146_n.jpg">
+<h3>Rare Currency & Coins</h3>
+<p>Examples of historical notes and coins.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="checker">
+
+<h2>Coin & Bill Value Checker</h2>
+
+<div class="checkers">
+
+<div class="checker">
+
+<h3>Coin Value Checker</h3>
+
+<input id="coinName" placeholder="Coin Name">
+<input id="coinYear" placeholder="Year">
+
+<button onclick="findCoinValue()">Check Value</button>
+
+<div class="result" id="coinResult">
+Enter a coin and year.
+</div>
+
+</div>
+
+<div class="checker">
+
+<h3>Bill Value Checker</h3>
+
+<input id="billName" placeholder="Bill Name">
+<input id="billYear" placeholder="Year">
+
+<button onclick="findBillValue()">Check Value</button>
+
+<div class="result" id="billResult">
+Enter a bill and year.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="shop">
+
+<h2>🛍️ Mint Condition Club Shop</h2>
+
+<div class="shop-grid">
+
+<div class="shop-card">
+<h3>Official Club Merchandise</h3>
+
+<p>
+Support the club with shirts, hoodies, mugs, stickers and more.
+</p>
+
+<br>
+
+<a href="https://mint-condition.myspreadshop.com/"
+target="_blank"
+class="shop-btn">
+Visit Shop
+</a>
+
+</div>
+
+<div class="shop-card">
+
+<h3>Collector Apparel & Gifts</h3>
+
+<p>
+Browse our complete merchandise collection and show your support.
+</p>
+
+<br>
+
+<a href="https://mint-condition.myspreadshop.com/"
+target="_blank"
+class="shop-btn">
+Browse Products
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>📬 Contact The Club</h2>
+
+<div class="contact-card">
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="6" placeholder="Your Message" required></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<h3>Mint Condition Coin & Currency Collecting Club</h3>
+<p>Preserving History One Coin at a Time</p>
+</footer>
+
+<script>
+
+const coinDatabase=[
+{name:"Morgan Dollar",year:1881,value:"$50-$500"},
+{name:"Lincoln Cent",year:1909,value:"$800-$3,000+"}
+];
+
+const billDatabase=[
+{name:"Silver Certificate",year:1957,value:"$2-$20"},
+{name:"United States Note",year:1928,value:"$10-$500+"}
+];
+
+function findCoinValue(){
+
+let name=document.getElementById("coinName").value.toLowerCase().trim();
+let year=Number(document.getElementById("coinYear").value);
+
+let result=coinDatabase.find(
+coin=>coin.name.toLowerCase()===name && coin.year===year
+);
+
+document.getElementById("coinResult").innerHTML=
+result ?
+result.name + "<br>Estimated Value: " + result.value :
+"Coin not found.";
+}
+
+function findBillValue(){
+
+let name=document.getElementById("billName").value.toLowerCase().trim();
+let year=Number(document.getElementById("billYear").value);
+
+let result=billDatabase.find(
+bill=>bill.name.toLowerCase()===name && bill.year===year
+);
+
+document.getElementById("billResult").innerHTML=
+result ?
+result.name + "<br>Estimated Value: " + result.value :
+"Bill not found.";
+}
+
+</script>
+
+</body>
+</html>
